@@ -8,6 +8,7 @@ import img3 from "../assets/photo-3.png";
 import img4 from "../assets/photo-4.png";
 import img5 from "../assets/photo-5.png";
 import img6 from "../assets/photo-6.png";
+import img7 from "../assets/photo-7.png";
 import { Brush, Droplets, ShoppingBag, Sparkles, Wind } from "lucide-react";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 
@@ -131,6 +132,7 @@ const PHOTOS = [
     { src: img4, alt: "Finitions au rasoir" },
     { src: img5, alt: "Intérieur du salon" },
     { src: img6, alt: "Coupe et barbe" },
+    { src: img7, alt: "Coupe et barbe" },
 ];
 
 const INSTAGRAM_URL = "https://www.instagram.com/kader_baber?hvrq=MW9lNWtvenQ2dm5lMw"

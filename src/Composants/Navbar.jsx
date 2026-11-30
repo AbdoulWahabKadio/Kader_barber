@@ -40,16 +40,18 @@ export default function Nav() {
                 aria-label="Navigation principale"
                 className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 md:h-20 md:px-10"
             >
-                {/* Logo */}
-                <a href="#accueil" onClick={close} className="flex items-center gap-3">
-                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[#F5C542] text-[#171717]">
-                        <Scissors className="h-5 w-5" aria-hidden="true" />
+
+                <a href="#accueil" onClick={close} className="flex items-center gap-2 md:gap-3">
+                    <span className="flex h-8 w-8 md:h-10 md:w-10 items-center justify-center rounded-full bg-[#F5C542] text-[#171717]">
+                        <Scissors className="h-4 w-4 md:h-5 md:w-5" aria-hidden="true" />
                     </span>
-                    <span className="text-xl font-extrabold tracking-wide md:text-2xl">
+
+                    <span className="text-base md:text-2xl font-extrabold tracking-wide">
                         <span className="text-[#F5E9D0]">KADER</span>
                         <span className="text-[#F5C542]">_BARBER</span>
                     </span>
                 </a>
+
 
                 {/* Menu desktop */}
                 <div className="hidden items-center gap-9 md:flex">
