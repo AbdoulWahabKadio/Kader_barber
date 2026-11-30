@@ -1,7 +1,13 @@
 
 import { useEffect, useRef, useState } from "react";
 import { ArrowRight, Clock, MapPin, Scissors } from "lucide-react";
-import img from "../assets/image.png";
+import img from "../assets/images.png";
+import img1 from "../assets/photo-1.png";
+import img2 from "../assets/photo-2.png";
+import img3 from "../assets/photo-3.png";
+import img4 from "../assets/photo-4.png";
+import img5 from "../assets/photo-5.png";
+import img6 from "../assets/photo-6.png";
 import { Brush, Droplets, ShoppingBag, Sparkles, Wind } from "lucide-react";
 import { ChevronLeft, ChevronRight, X, ZoomIn } from "lucide-react";
 
@@ -105,25 +111,26 @@ function Typed({ text, count, caret, className = "" }) {
 const COIFFURES = [
     { name: "Coupe homme", desc: "Coupe classique aux ciseaux ou à la tondeuse", price: "40 DH" },
     { name: "Dégradé", desc: "Fade net et précis, finitions au rasoir", price: "40 DH" },
-    { name: "Taille de barbe", desc: "Contours, mise en forme et soin de la barbe", price: "30 DH" },
-    { name: "Coupe + barbe", desc: "La formule complète pour un style soigné", price: "50 DH" },
+    { name: "Soin de visage", desc: "Nettoyage et soins relaxant", price: "30 DH" },
+    { name: "Coupe + barbe", desc: "La formule complète pour un style soigné", price: "60 DH" },
     { name: "Coloration", desc: "Teinture cheveux ou barbe, rendu naturel", price: "80 DH" },
-    { name: "Soin du visage", desc: "Nettoyage et soin relaxant", price: "70 DH" },
+    { name: "Coiffure+Soin du visage", desc: "Coiffure et soin relaxant", price: "70 DH" },
 ];
 
 const PRODUITS = [
     { name: "Huile à barbe", tag: "Barbe", price: "70 DH", Icon: Droplets },
-    { name: "Brosse à cheveux", tag: "cheveux", price: "45 DH", Icon: Brush },
-    { name: "Peigne", tag: "Cheveux", price: "55 DH", Icon: Wind },
-    { name: "Shampoing", tag: "Cheveux", price: "50 DH", Icon: Droplets },
+    { name: "Brosse à cheveux", tag: "cheveux", price: "55 DH", Icon: Brush },
+    { name: "Peigne", tag: "Cheveux", price: "45 DH", Icon: Wind },
+    { name: "Huile à cheveux", tag: "Cheveux", price: "70 DH", Icon: Droplets }
+
 ];
 const PHOTOS = [
-    { src: "/galerie/photo-1.jpg", alt: "Dégradé réalisé au salon Kader Barber" },
-    { src: "/galerie/photo-2.jpg", alt: "Taille de barbe soignée" },
-    { src: "/galerie/photo-3.jpg", alt: "Coupe homme classique" },
-    { src: "/galerie/photo-4.jpg", alt: "Finitions au rasoir" },
-    { src: "/galerie/photo-5.jpg", alt: "Intérieur du salon" },
-    { src: "/galerie/photo-6.jpg", alt: "Coupe et barbe" },
+    { src: img1, alt: "Dégradé réalisé au salon Kader Barber" },
+    { src: img2, alt: "Taille de barbe soignée" },
+    { src: img3, alt: "Coupe homme classique" },
+    { src: img4, alt: "Finitions au rasoir" },
+    { src: img5, alt: "Intérieur du salon" },
+    { src: img6, alt: "Coupe et barbe" },
 ];
 
 const INSTAGRAM_URL = "https://www.instagram.com/kader_baber?hvrq=MW9lNWtvenQ2dm5lMw"
@@ -206,26 +213,6 @@ export default function Home() {
                             pour révéler votre style.
                         </p>
 
-                        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
-                            <a
-                                href="#reserver"
-                                className="group inline-flex w-full items-center justify-center gap-3 rounded-lg bg-[#F5C542] px-7 py-4 font-bold text-[#171717] transition-all duration-300 hover:bg-[#ffe080] hover:shadow-[0_0_20px_rgba(245,197,66,0.4)] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#F5C542]/50 sm:w-auto"
-                            >
-                                Réserver maintenant
-                                <ArrowRight
-                                    size={20}
-                                    aria-hidden="true"
-                                    className="transition-transform duration-300 group-hover:translate-x-1"
-                                />
-                            </a>
-
-                            <a
-                                href="#services"
-                                className="inline-flex w-full items-center justify-center rounded-lg border border-[#F5E9D0]/30 px-7 py-4 font-semibold text-[#F5E9D0] transition-all duration-300 hover:border-[#F5C542] hover:text-[#F5C542] focus:outline-none focus-visible:ring-4 focus-visible:ring-[#F5C542]/50 sm:w-auto"
-                            >
-                                Nos services
-                            </a>
-                        </div>
 
                         {/* Infos pratiques */}
                         <ul className="mt-10 flex flex-col gap-4 border-t border-[#F5E9D0]/10 pt-6 text-sm text-[#F5E9D0]/75">

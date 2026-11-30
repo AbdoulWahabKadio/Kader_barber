@@ -72,8 +72,8 @@ export default function Footer() {
                                 KADER<span className="text-[#F5C542]">_BARBER</span>
                             </span>
                         </p>
-                        <p className="max-w-sm text-xl ml-6 leading-relaxed text-[#F5E9D0]/70">
-                            Beauté.Cosmetique.Soins
+                        <p className="max-w-sm ml-6 leading-relaxed text-[#F5E9D0]/70">
+                            Beauté-Cosmetique-Soins
                         </p>
                     </div>
 
